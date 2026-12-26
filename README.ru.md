@@ -61,7 +61,7 @@
 Сторонние программы в сборке:
 
 - **ffmpeg и ffprobe**, GPL-3.0, отдельные программы. Исходный код: [ffmpeg.org](https://ffmpeg.org/download.html), сборка: [gyan.dev](https://www.gyan.dev/ffmpeg/builds/)
-- **nv-raw.exe** использует [rawler](https://github.com/dnglab/dnglab), LGPL-2.1
+- **nv-raw.exe**, LGPL-2.1 или новее, отдельная программа, которая открывает файлы камер с помощью [rawler](https://github.com/dnglab/dnglab). Её исходный код лежит в `ThirdParty-LICENSE.txt`, и её можно заменить своей сборкой
 - **ONNX Runtime**, MIT, и **DirectML** от Microsoft
 
-Тексты лицензий ffmpeg, ONNX Runtime и DirectML лежат рядом с программой.
+Тексты лицензий этих программ и всех библиотек внутри идут вместе с программой: файлы `*-LICENSE.txt` рядом с ней и «Настройки → Лицензии» (с версии 0.1.49).
