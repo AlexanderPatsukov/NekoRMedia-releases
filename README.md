@@ -61,7 +61,7 @@ It holds only the builds, not the source code. The files and events in the scree
 Third-party programs in the build:
 
 - **ffmpeg and ffprobe**, GPL-3.0, separate programs. Source: [ffmpeg.org](https://ffmpeg.org/download.html), build: [gyan.dev](https://www.gyan.dev/ffmpeg/builds/)
-- **nv-raw.exe** uses [rawler](https://github.com/dnglab/dnglab), LGPL-2.1
+- **nv-raw.exe**, LGPL-2.1-or-later, a separate program that opens camera files with [rawler](https://github.com/dnglab/dnglab). Its source is in `ThirdParty-LICENSE.txt`, and you may put your own build in its place
 - **ONNX Runtime**, MIT, and **DirectML** by Microsoft
 
-The licence texts of ffmpeg, ONNX Runtime and DirectML come with the app.
+The licence texts of these and of every library inside come with the app: the `*-LICENSE.txt` files beside it, and Settings → Licences (from version 0.1.49).
